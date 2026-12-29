@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="neural-banner.svg" alt="Muhammad Essa - Data Analyst and Data Science candidate" width="100%"/>
+<img src="animation.gif" alt="Muhammad Essa - Data Analyst and Data Science candidate" width="100%"/>
 
 <br/>
 
