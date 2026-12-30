@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="animation.gif" alt="Muhammad Essa - Data Analyst and Data Science candidate" width="100%"/>
+<img src="animation (1).gif" alt="Muhammad Essa - Data Analyst and Data Science candidate" width="100%"/>
 
 <br/>
 
